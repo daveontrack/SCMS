@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark: #173D2A;
+  --color-primary: #2E7D32;
+  --color-bg: #F7F9F6;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  font-family: var(--font-sans);
+}
+
+@media print {
+  body * { visibility: hidden; }
+  .print\:block, .print\:block * { visibility: visible; }
+  .print\:hidden { display: none; }
+}

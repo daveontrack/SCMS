@@ -1,0 +1,52 @@
+# .gitignore for SCMS (React + ASP.NET Core + Visual Studio Code)
+# Source documentation is intentionally NOT ignored.
+
+# --- Node / React (frontend) ---
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.DS_Store
+
+# --- .NET / ASP.NET Core (backend) ---
+backend/bin/
+backend/obj/
+backend/*.user
+backend/*.suo
+backend/.vs/
+backend/packages/
+backend/*.cache
+backend/TestResults/
+backend/*.trx
+
+# --- Visual Studio Code ---
+.vscode/
+*.code-workspace
+
+# --- General ---
+*.log
+logs/
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*.swo
+.idea/
+
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# --- Database / migrations artifacts (keep scripts tracked if added later) ---
+# database/migrations/  (uncomment if migrations should be ignored)
