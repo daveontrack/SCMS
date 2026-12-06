@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Products - SCMS</title><link rel="stylesheet" href="styles.css"/></head>
+<body><div class="layout"><aside class="sidebar"><h2>SCMS</h2><div class="role">Role: Admin</div><nav><a href="dashboard.html">Dashboard</a>
+<a href="customer-insights.html">Customer Insights</a>
+<a href="customer-activity.html">Customer Activity</a>
+<a href="customer-loyalty.html">Customer Loyalty</a>
+<a href="feedback.html">Customer Feedback</a>
+<a href="followups.html">Follow-ups</a>
+<a href="products.html">Products</a>
+<a href="categories.html">Categories</a>
+<a href="customers.html">Customers</a>
+<a href="suppliers.html">Suppliers</a>
+<a href="sales.html">Sales / Checkout</a>
+<a href="sales-history.html">Sales History</a>
+<a href="inventory.html">Inventory</a>
+<a href="purchases.html">Purchases</a>
+<a href="new-purchase.html">New Purchase</a>
+<a href="purchase-details.html">Purchase Details</a>
+<a href="reports.html">Reports</a>
+<a href="discounts.html">Discounts</a>
+<a href="master-data.html">Master Data</a>
+<a href="users.html">Users</a>
+<a href="states.html">Prototype States</a>
+<a href="unauthorized.html">Unauthorized</a>
+<a href="not-found.html">Not Found</a></nav></aside>
+<main class="content"><div class="topbar"><h1>Products</h1><a class="btn ghost" href="index.html">Logout</a></div>
+<div class="card"><div class="form-row"><div class="form-group"><label>Search</label><input placeholder="name or SKU"/></div><div class="form-group"><label>Category</label><select><option>All</option><option>Beverages</option></select></div></div>
+<a class="btn" href="#">Add Product</a></div>
+<div class="card"><table><thead><tr><th>SKU</th><th>Name</th><th>Category</th><th>Price (ETB)</th><th>Stock</th><th>Status</th><th>Actions</th></tr></thead><tbody>
+<tr><td>SKU-001</td><td>Coffee 500g</td><td>Beverages</td><td>120.00</td><td>3</td><td><span class="badge warning">Low</span></td><td><a href="#">Edit</a> <a href="#">Deactivate</a></td></tr>
+<tr><td>SKU-002</td><td>Sugar 1kg</td><td>Groceries</td><td>80.00</td><td>50</td><td><span class="badge success">Active</span></td><td><a href="#">Edit</a> <a href="#">Deactivate</a></td></tr>
+</tbody></table><p class="empty">No products found.</p></div>
+<div class="card"><h3>Add/Edit Product</h3><div class="form-row"><div class="form-group"><label>SKU</label><input/></div><div class="form-group"><label>Name</label><input/></div></div>
+<div class="form-row"><div class="form-group"><label>Category</label><select><option>Beverages</option></select></div><div class="form-group"><label>Unit</label><input/></div></div>
+<div class="form-row"><div class="form-group"><label>Cost Price</label><input/></div><div class="form-group"><label>Selling Price</label><input/></div></div>
+<a class="btn success" href="#">Save</a><a class="btn secondary" href="#">Cancel</a></div>
+</main></div></body></html>

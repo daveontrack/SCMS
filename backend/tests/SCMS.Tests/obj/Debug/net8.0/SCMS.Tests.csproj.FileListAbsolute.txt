@@ -456,3 +456,4 @@ C:\Users\Dave On Track\OneDrive\Desktop\class course\CSHARP\retail\backend\tests
 C:\Users\Dave On Track\OneDrive\Desktop\class course\CSHARP\retail\backend\tests\SCMS.Tests\obj\Debug\net8.0\SCMS.Tests.pdb
 C:\Users\Dave On Track\OneDrive\Desktop\class course\CSHARP\retail\backend\tests\SCMS.Tests\obj\Debug\net8.0\SCMS.Tests.genruntimeconfig.cache
 C:\Users\Dave On Track\OneDrive\Desktop\class course\CSHARP\retail\backend\tests\SCMS.Tests\obj\Debug\net8.0\ref\SCMS.Tests.dll
+C:\Users\Dave On Track\OneDrive\Desktop\class course\CSHARP\retail\backend\tests\SCMS.Tests\obj\Debug\net8.0\SCMS.Tests.sourcelink.json

@@ -16,8 +16,8 @@ frontend/yarn-error.log*
 frontend/.DS_Store
 
 # --- .NET / ASP.NET Core (backend) ---
-backend/bin/
-backend/obj/
+backend/**/bin/
+backend/**/obj/
 backend/*.user
 backend/*.suo
 backend/.vs/
@@ -27,7 +27,6 @@ backend/TestResults/
 backend/*.trx
 
 # --- Visual Studio Code ---
-.vscode/
 *.code-workspace
 
 # --- General ---
@@ -41,12 +40,13 @@ Thumbs.db
 .idea/
 
 # --- Secrets (never commit) ---
-.env
-.env.*
 !.env.example
 secrets.json
 appsettings.Development.json
 appsettings.Local.json
+docs/*.local.md
 
 # --- Database / migrations artifacts (keep scripts tracked if added later) ---
 # database/migrations/  (uncomment if migrations should be ignored)
+config.bat
+node_modules

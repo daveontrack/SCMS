@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Sales / Checkout - SCMS</title><link rel="stylesheet" href="styles.css"/></head>
+<body><div class="layout"><aside class="sidebar"><h2>SCMS</h2><div class="role">Role: Admin</div><nav><a href="dashboard.html">Dashboard</a>
+<a href="customer-insights.html">Customer Insights</a>
+<a href="customer-activity.html">Customer Activity</a>
+<a href="customer-loyalty.html">Customer Loyalty</a>
+<a href="feedback.html">Customer Feedback</a>
+<a href="followups.html">Follow-ups</a>
+<a href="products.html">Products</a>
+<a href="categories.html">Categories</a>
+<a href="customers.html">Customers</a>
+<a href="suppliers.html">Suppliers</a>
+<a href="sales.html">Sales / Checkout</a>
+<a href="sales-history.html">Sales History</a>
+<a href="inventory.html">Inventory</a>
+<a href="purchases.html">Purchases</a>
+<a href="new-purchase.html">New Purchase</a>
+<a href="purchase-details.html">Purchase Details</a>
+<a href="reports.html">Reports</a>
+<a href="discounts.html">Discounts</a>
+<a href="master-data.html">Master Data</a>
+<a href="users.html">Users</a>
+<a href="states.html">Prototype States</a>
+<a href="unauthorized.html">Unauthorized</a>
+<a href="not-found.html">Not Found</a></nav></aside>
+<main class="content"><div class="topbar"><h1>Sales / Checkout</h1><a class="btn ghost" href="index.html">Logout</a></div>
+<div class="grid grid-2">
+<div class="card"><h3>Product Search</h3><input placeholder="search product" style="width:100%;padding:8px;margin-bottom:8px"/>
+<table><thead><tr><th>Product</th><th>Price</th><th>Stock</th><th></th></tr></thead><tbody>
+<tr><td>Coffee 500g</td><td>120.00</td><td>3</td><td><a class="btn" href="#">Add</a></td></tr>
+</tbody></table></div>
+<div class="card"><h3>Cart</h3><table><thead><tr><th>Item</th><th>Qty</th><th>Line Total</th><th></th></tr></thead><tbody>
+<tr><td>Coffee 500g</td><td><input type="number" value="1" style="width:60px"/></td><td>120.00</td><td><a href="#">Remove</a></td></tr>
+</tbody></table>
+<div style="margin-top:12px"><strong>Subtotal:</strong> 120.00 ETB<br/><strong>Total:</strong> 120.00 ETB</div>
+<div style="margin-top:12px"><label>Customer</label><select style="width:100%;padding:8px"><option>Walk-in</option><option>Abebe Kebede</option></select></div>
+<div style="margin-top:12px"><h4>Payments</h4><div class="form-row"><div class="form-group"><label>Method</label><select><option>Cash</option><option>Bank Transfer</option><option>Telebirr</option><option>Chapa</option></select></div><div class="form-group"><label>Amount</label><input/></div></div><a class="btn" href="#">Add Payment</a></div>
+<div style="margin-top:12px"><a class="btn success" href="#">Complete Sale</a><a class="btn secondary" href="#">Save Draft</a></div>
+</div>
+</div>
+<div class="card modal"><h3>Receipt</h3><p>Sale # SL-20261201-AB12</p><p>Total: 120.00 ETB</p><p>Paid: 120.00 ETB</p><a class="btn" href="#">Print</a><a class="btn secondary" href="#">Close</a></div>
+</main></div></body></html>

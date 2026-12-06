@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SCMS.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e879d0b8c80d36ec891efe2bc2ab69dacf67cc3c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+918a03891366d974fc110477d22487c53ef4c543")]
 [assembly: System.Reflection.AssemblyProductAttribute("SCMS.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SCMS.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

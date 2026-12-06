@@ -4,7 +4,7 @@ import { useAuth } from '../context/AuthContext'
 import { getProducts } from '../services/productService'
 import { getCustomers } from '../services/customerService'
 import { getDiscounts } from '../services/discountService'
-import { createSale, addSaleItem, removeSaleItem, updateSale, completeSale, getReceipt } from '../services/saleService'
+import { createSale, addSaleItem, removeSaleItem, updateSale, completeSale, getReceipt, addPayment } from '../services/saleService'
 
 export default function SalesPage() {
   const { user } = useAuth()
